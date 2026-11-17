@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <script>(function(){var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Andika Bramastra</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="nav-wrapper">
+        <nav class="navbar-custom">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="certification.html">Certification</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle Day/Night">
+            <span class="theme-icon theme-icon--moon"><i class="fa-solid fa-moon"></i></span>
+            <span class="theme-icon theme-icon--sun"><i class="fa-solid fa-sun"></i></span>
+        </button>
+        <button class="lang-toggle" id="langToggle" aria-label="Change language" title="Language: ENG / IND">
+            <span class="lang-opt" data-l="id">IND</span><span class="lang-sep">/</span><span class="lang-opt" data-l="en">ENG</span>
+        </button>
+    </div>
+
+    <main>
+        <section class="section">
+            <div class="container">
+
+                <span class="section-label">About</span>
+                <h1 class="section-title typing-title" data-text="Who I Am"></h1>
+                <p class="section-subtitle">
+                    Passionate about technology, web development, Internet of Things.
+                </p>
+
+                <div class="about-layout">
+
+                    <!-- LEFT -->
+                    <div class="about-profile">
+                        <div class="about-photo">
+                            <img id="about-slider" src="assets/images/prototype.jpeg" alt="Andika Bramastra">
+                            <div class="photo-badge">Featured Activities</div>
+                        </div>
+                        <div class="about-description">
+                            <p>Hello! I'm Andika Bramastra, a Computer Systems graduate from Institut Bisnis dan Teknologi Indonesia with a passion for technology, web development, and the Internet of Things (IoT).</p>
+                            <p>I have experience in Front-End Development, Data Management, IT Support, Digital Marketing, and Entrepreneurship. I enjoy learning new technologies, solving problems, and turning ideas into practical solutions.</p>
+                            <p>In my free time, I enjoy coding, watching movies, and exploring new topics. I am a fast learner, adaptable, and always eager to grow both personally and professionally.</p>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT -->
+                    <div class="education-grid">
+                        <div class="education-card">
+                            <img src="assets/images/instiki.png" alt="INSTIKI">
+                            <h3>Institut Bisnis dan Teknologi Indonesia</h3>
+                            <span>Bachelor of Computer Systems</span>
+                            <p>2022 – 2026</p>
+                        </div>
+                        <div class="education-card">
+                            <img src="assets/images/dwijendra.png" alt="Dwijendra">
+                            <h3>SMA Dwijendra Denpasar</h3>
+                            <span>Senior High School</span>
+                            <p>2019 – 2022</p>
+                        </div>
+                        <div class="cv-download">
+                            <div class="cv-dropdown-wrapper" id="cvDropdown">
+                                <button class="btn-cv" id="cvToggleBtn" aria-haspopup="true" aria-expanded="false">
+                                    <i class="fa-solid fa-file-lines"></i>
+                                    Here's My CV
+                                    <i class="fa-solid fa-chevron-down cv-chevron" id="cvChevron"></i>
+                                </button>
+                                <div class="cv-dropdown-menu" id="cvDropdownMenu">
+                                    <a href="assets/files/Cv. Andika Bramastra ENG.pdf" download class="cv-dropdown-item">
+                                        <i class="fa-solid fa-file-arrow-down"></i>
+                                        English Version
+                                    </a>
+                                    <a href="assets/files/Cv. Andika Bramastra.pdf" download class="cv-dropdown-item">
+                                        <i class="fa-solid fa-file-arrow-down"></i>
+                                        Versi Bahasa
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>© 2026 Andika Bramastra. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
